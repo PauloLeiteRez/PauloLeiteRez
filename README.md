@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá! Eu sou Paulo Rezende 👋
 
-<!--
-**PauloLeiteRez/PauloLeiteRez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Estudante de Tecnologia da Informação | Foco em Help Desk N1 e Suporte Técnico
 
-Here are some ideas to get you started:
+Estou desenvolvendo meus conhecimentos em Tecnologia da Informação, com foco em suporte técnico, atendimento ao usuário e desenvolvimento de soluções práticas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Conhecimentos e tecnologias
+
+- Python
+- FastAPI
+- HTML5 e CSS3
+- JavaScript
+- SQLite
+- Git e GitHub
+- APIs REST
+- Pytest
+
+### 🚀 Projeto em destaque
+
+**HelpDesk-N1 — Sistema de Gerenciamento de Chamados Técnicos**
+
+Projeto prático desenvolvido para simular uma central de atendimento de TI, com cadastro e acompanhamento de chamados técnicos.
+
+[Conheça meu projeto HelpDesk-N1](https://github.com/PauloLeiteRez/HelpDesk-N1)
+
+### 🎯 Objetivo profissional
+
+Busco uma oportunidade na área de TI, especialmente em Help Desk N1, Service Desk e Suporte Técnico Júnior, para aplicar meus conhecimentos, aprender continuamente e contribuir com a equipe.
+
+### 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/paulo-rezende-296a3bb9/)
